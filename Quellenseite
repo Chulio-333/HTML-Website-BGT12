@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -12,7 +11,7 @@
 </head>
 <body>
 	<h2>
-	<a href="Neues Textdokument.html"><img src="bilder/logo.PNG" alt="Logo" style="height: 20vh;border: 10px solid #3B2121;" /></a>
+	<a href="index_page.html"><img src="bilder/logo.PNG" alt="Logo" style="height: 20vh;border: 10px solid #3B2121;" /></a>
   	<div style="display: grid;">
 		<div class="hq" style="justify-self: center;">Quellenseite</div>
 	<a href="index_page.html"> Zurück zur Hauptseite </a><!--zurück zur Main website-->
