@@ -20,24 +20,21 @@
 		<thead>
 			<tr>
 				<th class="hq2">Beschreibung</th>
-				<th class="hq2">Author</th>
 				<th class="hq2">Link zur Quelle(inspiration)</th>
 			</tr>
 		</thead>
 		<tbody>
 			<tr>
 				<td>Hunde wau wau</td>
-				<td>kp </td>
 				<td><a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDcOUEzlPVfbbTJuNOmKIHK6ALl6MnvsblvDdxQCF8BjHCHYq5jB9fu9TLLF0x-Y3Xiy3dSBdcsQzOfesDvjRvQll7BSiugWqzeGLRmHR-8w&s=10" target="blank">Bild 1.4 hund</a></td>
 			</tr>
 			<tr>
-				<td>Hasenmensch 3</td><!-- Bei eigenen Bildern halt ohne Link einfach-->
-				<td>Julian</td>
+				<td>Julian Website</td><!-- Bei eigenen Bildern halt ohne Link einfach-->
+				<td><a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDcOUEzlPVfbbTJuNOmKIHK6ALl6MnvsblvDdxQCF8BjHCHYq5jB9fu9TLLF0x-Y3Xiy3dSBdcsQzOfesDvjRvQll7BSiugWqzeGLRmHR-8w&s=10" target="blank">Informationen Ultrakill</a></td>
 			</tr>			
 			<tr>
 				<td>Kirbymug</td>
 				<td>Felix</td>
-				<td>Nix hier</td>
 			</tr>			
 			<tr>
 				<td></td>
