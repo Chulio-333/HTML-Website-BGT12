@@ -11,10 +11,11 @@
 
 </head>
 <body>
+	<h2>
 	<a href="Neues Textdokument.html"><img src="bilder/logo.PNG" alt="Logo" style="height: 20vh;border: 10px solid #3B2121;" /></a>
   	<div style="display: grid;">
 		<div class="hq" style="justify-self: center;">Quellenseite</div>
-	<a href="Neues Textdokument.html" >Zurueck Zur Galerie </a><!--zurück zur Main website-->
+	<a href="index_page.html"> zurueck zur haubt seite </a><!--zurück zur Main website-->
 	<table border="1">
 		<thead>
 			<tr>
@@ -61,6 +62,6 @@
 		</tbody>
 	</table>
 	</div>
+	</h2> 
 </body>
 </html>
- 
