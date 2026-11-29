@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset=`"utf-8">
+  <meta charset="utf-8">
 	<meta name="author" content="felix.goeen,julian.coop,jonathan.klingberg">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, ">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Quellenseite</title>
 	<link rel="stylesheet" href="style.css">
 
 
 </head>
 <body>
-	<h2>
+	<div>
 	<a href="index_page.html"><img src="bilder/logo.PNG" alt="Logo" style="height: 20vh;border: 10px solid #3B2121;" /></a>
   	<div style="display: grid;">
 		<div class="hq" style="justify-self: center;">Quellenseite</div>
@@ -18,8 +18,8 @@
 	<table border="1" class="liq">
 		<thead>
 			<tr>
-				<th class="hq2">Beschreibung</th>
-				<th class="hq2">Link zur Quelle(inspiration)</th>
+				<th class="h2">Beschreibung</th>
+				<th class="h2">Link zur Quelle(inspiration)</th>
 			</tr>
 		</thead>
 		<tbody>
@@ -32,32 +32,32 @@
 				<td><a href="https://pranx.com/fake-virus/" target="blank">Informationen Ultrakill</a></td>
 			</tr>			
 			<tr>
-				<td>Kirbymug</td>
-				<td>Felix</td>
-			</tr>			
+				<td>felix kirby 3 kirbys/text feld</td>
+				<td><a href="https://wikirby.com/wiki/The_Crystal_Shards" target="blank">Kirby 64: The Crystal Shards (WiKirby)</a></td>
+			</tr>	
 			<tr>
-				<td></td>
-				<td></td>
-			</tr>			
-			<tr>
-				<td></td>
-				<td></td>
-			</tr>			
-			<tr>
-				<td></td>
-				<td></td>
-			</tr>			
-			<tr>
-				<td></td>
-				<td></td>
-			</tr>			
-			<tr>
-				<td></td>
-				<td></td>
+				<td>felix kirby tasse</td>
+				<td><a href="https://nintendo.co.uk/Games/Nintendo-Switch/Kirby-and-the-Forgotten-Land-2045110.html" target="blank">Kirby and the Forgotten Land (Nintendo)</a></td>
 			</tr>
+			<tr>
+				<td>felix kreaturen/spinnen waffen</td>
+				<td><a href="https://myanimelist.net/character/132067" target="blank">Entoma Vasilissa Zeta aus Overlord (MyAnimeList)</a></td>
+			</tr>		
+			<tr>
+				<td>felix fliegendes auge</td>
+				<td><a href="https://terraria.wiki.gg/wiki/Demon_Eye" target="blank">Demon Eye (Terraria Wiki)</a></td>
+			</tr>
+			<tr>
+				<td>felix spinnen familie</td>
+				<td><a href="https://www.mariowiki.com/Broggy" target="blank">Broggy (Super Mario Wiki)</a><br><a href="https://mario.wiki.gallery/images/d/d2/Blodog.png" target="blank">Bild: Broggy Artwork</a></td>
+			</tr>			
+			<tr>
+				<td>felix king k rule</td>
+				<td><a href="https://www.mariowiki.com/King_K_Rool" target="blank">King K. Rool (Super Mario Wiki)</a></td>
+			</tr>			
 		</tbody>
 	</table>
 	</div>
-	</h2> 
+	</div>
 </body>
 </html>
