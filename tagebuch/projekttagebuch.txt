@@ -22,4 +22,4 @@ samstag
 sontag
 -julian   :
 -felix    : baut seine info page, macht ein link für julian, und arbeitet an den quellen 
--johnathan:
+-johnathan: mentale vorbereitung durch schlaf
