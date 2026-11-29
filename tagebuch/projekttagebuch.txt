@@ -15,3 +15,11 @@ Freiag
 -Julian    :grid optimiert, css verbessert (größen, overflow), actual content :O, erste galarie seite!
 -Felix     :erstellt die titel seite macht den projekt tage buch und img ref page
 -Jonathan  : Anpassen von css und quellenseite
+samstag
+-julian   :
+-felix    : arbeitet and der eigennen galerie bringt, bilder rein und bildet seine infos in der index page mit seinen verlinkungen 
+-johnathan:
+sontag
+-julian   :
+-felix    : baut seine info page, macht ein link für julian, und arbeitet an den quellen 
+-johnathan:
