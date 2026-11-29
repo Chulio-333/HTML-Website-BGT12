@@ -24,7 +24,7 @@ h2 {
 	grid-template-columns: 20% 60% 20%;
 	justify-self: center;
 	grid-template-areas:
-		"logo header navi"
+		"logo header header"
 		"quick content content"
 		"footer footer footer"
 }
@@ -38,11 +38,6 @@ header{
 	grid-area: header;
 	background-color: white
 } 
-
-.navi{
-	grid-area: navi;
-	background-color: white;
-}
 
 .quick{
 	grid-area: quick;
@@ -68,7 +63,7 @@ footer{
 	grid-template-columns: 20% 60% 20%;
 	justify-self: center;
 	grid-template-areas:
-		"logo header navi"
+		"logo header header"
 		"content content content"
 		"footer footer footer"
 		}
