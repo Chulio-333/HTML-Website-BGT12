@@ -2,6 +2,10 @@ body {
 	background-image: url("bilder/background.jpeg"); 
 	background-size:190px
 }
+li{
+	font-size: 25;
+}
+
 h1{
 	justify-self: center;
 	font-family: arial;
