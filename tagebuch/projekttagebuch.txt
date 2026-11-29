@@ -18,8 +18,8 @@ Freiag
 samstag
 -julian   :aller erste fully fletched content seite über chulio verlinkt.
 -felix    : arbeitet and der eigennen galerie bringt, bilder rein und bildet seine infos in der index page mit seinen verlinkungen 
--johnathan:
+-johnathan: CS2 gespielt
 sontag
--julian   :verlinkungen gefixed, css erneurt,
+-julian   :verlinkungen gefixed, css erneurt, quellenseite komplett überarbeitet da sie keinen grid hatte
 -felix    : baut seine info page, macht ein link für julian, und arbeitet an den quellen 
 -johnathan: mentale vorbereitung durch schlaf
