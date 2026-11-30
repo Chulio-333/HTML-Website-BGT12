@@ -7,19 +7,26 @@ tag2.
 - felix   : startet das tagebuch und den bilder folder 
 - jonathan: kein zugriff auf daten... 
 Tag3.
--julian   :Erstellen von Grid
--felix    :ladet bilder hoch und und macht die links dazu und zur Verlinkung der seiten 
--jonathan :erstellen der Quellenwebsite
+-julian   : Erstellen von Grid
+-felix    : ladet bilder hoch und und macht die links dazu und zur Verlinkung der seiten 
+-jonathan : erstellen der Quellenwebsite
 
-Freiag
--Julian    :grid optimiert, css verbessert (größen, overflow), actual content :O, erste galarie seite!
--Felix     :erstellt die titel seite macht den projekt tage buch und img ref page
+Freiag:
+-Julian    : grid optimiert, css verbessert (größen, overflow), actual content :O, erste galarie seite!
+-Felix     : erstellt die titel seite macht den projekt tage buch und img ref page
 -Jonathan  : Anpassen von css und quellenseite
-samstag
--julian   :aller erste fully fletched content seite über chulio verlinkt.
+
+Samstag:
+-julian   : aller erste fully fletched content seite über chulio verlinkt.
 -felix    : arbeitet and der eigennen galerie bringt, bilder rein und bildet seine infos in der index page mit seinen verlinkungen 
 -johnathan: CS2 gespielt
-sontag
--julian   :verlinkungen gefixed, css erneurt, quellenseite komplett überarbeitet da sie keinen grid hatte
+
+Sontag:
+-julian   : verlinkungen gefixed, css erneurt, quellenseite komplett überarbeitet da sie keinen grid hatte
 -felix    : baut seine info page, macht ein link für julian, und arbeitet an den quellen 
 -johnathan: mentale vorbereitung durch schlaf
+
+Montag:
+-julian   : Archel info page erstellt, quellen geupdated, bei den namen verlinkungen hinzugefügt,
+-felix    :
+-johnathan:
