@@ -28,5 +28,5 @@ Sontag:
 
 Montag:
 -julian   : Archel info page erstellt, quellen geupdated, bei den namen verlinkungen hinzugefügt,
--felix    :
+-felix    : über arbeitung ALLER htmls (auser johnathans) wobei ich meine und die haubt seiten bessonders überarbeitet habe 
 -johnathan:
