@@ -1,6 +1,10 @@
 body {
 	background-image: url("bilder/background.jpeg"); 
-	background-size:190px
+	background-size:190px;
+}
+
+img { 
+max-width: 100%; height: auto; 
 }
 
 ul{
@@ -19,9 +23,9 @@ a{
 }
 
 h1{
-	justify-self: center;
 	font-family: arial;
 	font-size: 60px;
+	text-align: center;
 }
 h2 {
 	font-family: arial;
@@ -40,9 +44,9 @@ h3 {
 	gap:10px;
 	height: 100vh;
 	width: 80vw;
-	border: 1px solid black;
-	grid-template-rows: 20% 70% 10%;
-	grid-template-columns: 20% 60% 20%;
+	border: 1px solid rgb(0, 0, 0);
+	grid-template-rows: 2fr 7fr 1fr;
+	grid-template-columns: 2fr 6fr 2fr;
 	justify-self: center;
 	grid-template-areas:
 		"logo header header"
@@ -57,7 +61,7 @@ h3 {
 
 header{
 	grid-area: header;
-	background-color: white
+	background-color: white;
 } 
 
 .quick{
@@ -80,25 +84,13 @@ footer{
 	gap:10px;
 	height: 100vh;
 	width: 80vw;
-	grid-template-rows: 20% 70% 10%;
-	grid-template-columns: 20% 60% 20%;
+	border: 1px solid rgb(0, 0, 0);
+	grid-template-rows: 2fr 7fr 1fr;
+	grid-template-columns: 2fr 6fr 2fr;
 	justify-self: center;
 	grid-template-areas:
 		"logo header header"
 		"content content content"
 		"footer footer footer"
 		}
-.hq{
-	background-color: black;
-	font-size:15vh;
-	font-weight: bold;
-	color: white;
-	text-decoration: underline;
-}
-.liq{
-	background-color: white;
-}
-.hq2{
-	font-size: 150%;
-	text-decoration: underline;
-}
+
