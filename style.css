@@ -93,4 +93,8 @@ footer{
 		"content content content"
 		"footer footer footer"
 		}
-
+.limp{
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+}
