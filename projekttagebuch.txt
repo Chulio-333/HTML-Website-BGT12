@@ -29,4 +29,4 @@ Sontag:
 Montag:
 -julian   : Archel info page erstellt, quellen geupdated, bei den namen verlinkungen hinzugefügt,
 -felix    :
--johnathan:
+-johnathan: Anpassen von Verlinkungen, erstellen von Galerie und Info Jonathan, erstellen impressum.
