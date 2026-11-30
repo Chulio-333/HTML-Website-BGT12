@@ -1,0 +1,152 @@
+body {
+	background-image: url("bilder/background.jpeg"); 
+	background-size:190px;
+}
+
+img { 
+max-width: 100%; height: auto; 
+}
+
+ul{
+	font-size: 20px;
+	font-family: arial;
+}
+
+p{
+	font-size: 20px;
+	font-family: arial;
+}
+
+a{
+	font-size: 20px;
+	font-family: arial;
+}
+
+h1{
+	font-family: arial;
+	font-size: 60px;
+	text-align: center;
+}
+h2 {
+	font-family: arial;
+	font-size: 25px;
+	text-align: center;
+}
+h3 {
+	font-family: arial;
+	font-size: 22px;
+
+	
+}
+.container_usual{
+	display: grid;
+	column-gap: 10px;
+	gap:10px;
+	height: 100vh;
+	width: 80vw;
+	border: 1px solid rgb(0, 0, 0);
+	grid-template-rows: 2fr 7fr 1fr;
+	grid-template-columns: 2fr 6fr 2fr;
+	justify-self: center;
+	grid-template-areas:
+		"logo header header"
+		"quick content content"
+		"footer footer footer"
+}
+
+.logo{
+	grid-area: logo;
+	background-color:white;
+}
+
+header{
+	grid-area: header;
+	background-color: white;
+} 
+
+.quick{
+	grid-area: quick;
+	background-color: white;
+}
+
+.content{
+	grid-area: content;
+	background-color: white;
+	overflow-x: hidden;
+}
+
+footer{
+	grid-area: footer;
+	background-color: white;
+}
+.container_titel{
+	display: grid;
+	gap:10px;
+	height: 100vh;
+	width: 80vw;
+	border: 1px solid rgb(0, 0, 0);
+	grid-template-rows: 2fr 7fr 1fr;
+	grid-template-columns: 2fr 6fr 2fr;
+	justify-self: center;
+	grid-template-areas:
+		"logo header header"
+		"content content content"
+		"footer footer footer"
+		}
+@media (max-width: 1000px) {
+    img:not(.logonosizechange) {
+        width: 75px;
+        height: auto;
+    }
+	h1{
+	font-family: arial;
+	font-size: 45px;
+	text-align: center;
+}
+	h2 {
+	font-family: arial;
+	font-size: 18px;
+	text-align: center;
+}
+	h3 {
+	font-family: arial;
+	font-size: 16px;
+
+	
+}
+	p{
+	font-size: 15px;
+	font-family: arial;
+}
+	.container_titel{
+	display: grid;
+	gap:10px;
+	height: 100vh;
+	width: 80vw;
+	border: 1px solid rgb(0, 0, 0);
+	/* 7fr => 5fr */
+	grid-template-rows: 2fr 7fr 1fr;
+	grid-template-columns: 2fr 4fr 2fr;
+	justify-self: center;
+	grid-template-areas:
+		"logo header header"
+		"content content content"
+		"footer footer footer"
+}
+	.container_usual{
+	display: grid;
+	column-gap: 10px;
+	gap:10px;
+	height: 100vh;
+	width: 80vw;
+	border: 1px solid rgb(0, 0, 0);
+	/* 7fr => 5fr */
+	grid-template-rows: 2fr 7fr 1fr;
+	grid-template-columns: 2fr 4fr 2fr;
+	justify-self: center;
+	grid-template-areas:
+		"logo header header"
+		"quick content content"
+		"footer footer footer"
+}
+}
